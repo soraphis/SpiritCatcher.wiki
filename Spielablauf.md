@@ -2,7 +2,7 @@
 
 ## Kurzüberblick
 
-Der Wald ist von einem Pilz befallen der einen hohen Geist, den Hüter des Waldes, befallen hat. Es gilt diesen zu besiegen oder (optional) zu läutern. 
+Der Wald ist von einem Pilz befallen der einen hohen Geist, den Hüter des Waldes, verseucht hat. Es gilt diesen zu besiegen oder (optional) zu läutern. 
 
 ## Storyeinstieg
 
@@ -12,7 +12,7 @@ Der Weg führt durch den Spukwald, ein Großteil der dortigen Spirits sind durch
 
 Der Protagonist kämpft und rätselt sich durch den Dungeon im Spukwald und stößt dort schließlich auf den befallenen hohen Geist des Waldes, Paraspor. Der Spieler kann sich diesem stellen, nachdem der Spirit besiegt (oder gefangen) ist breitet sich der Pilz zwar nicht weiter aus aber der Wald regeneriert nicht. Jedoch kann der Spieler nun weiter ins nächste Gebiet ziehen da sich die grünen Schleimpilze nach dem Kampf mit Paraspor aufgelöst haben. (um die Schwester zu heilen kann man entweder Paraspor läutern oder den Arzt im nächsten Dorf konsultieren.)
 
-Durch Dialoge bzw. aufmerksames Absuchen des Dungeons kann der Spieler einen Weg finden den Spirit nicht nur zu besiegen sondern zu läutern. Dadurch ist es dem Spieler verwehrt diesen zu fangen, der Wald regeneriert sich danach jedoch und ein weiteres Event wird freigeschaltet in dem der Spieler, wenn er zu diesem Gebiet zurück, kommt den Boss spirit in seiner reinen Form fangen kann.
+Durch Dialoge bzw. aufmerksames Absuchen des Dungeons kann der Spieler einen Weg finden den Spirit nicht nur zu besiegen sondern zu läutern. Dadurch ist es dem Spieler verwehrt diesen zu fangen, der Wald regeneriert sich danach jedoch und ein weiteres Event wird freigeschaltet in dem der Spieler, wenn er die Lichtung im Norden des Waldes betritt, den Boss Spirit in seiner reinen Form fangen kann.
 
 # Region 2: Verlorene Stadt Technologica
 
