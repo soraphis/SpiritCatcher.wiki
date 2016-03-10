@@ -1,1 +1,1 @@
-Welcome to the PokemonClone wiki!
+Welcome to the SpiritCatcher wiki!
