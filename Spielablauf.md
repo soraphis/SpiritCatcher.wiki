@@ -14,7 +14,7 @@ Der Protagonist kämpft und rätselt sich durch den Dungeon im Spukwald und stö
 
 Durch Dialoge bzw. aufmerksames Absuchen des Dungeons kann der Spieler einen Weg finden den Spirit nicht nur zu besiegen sondern zu läutern. Dadurch ist es dem Spieler verwehrt diesen zu fangen, der Wald regeneriert sich danach jedoch und ein weiteres Event wird freigeschaltet in dem der Spieler, wenn er zu diesem Gebiet zurück, kommt den Boss spirit in seiner reinen Form fangen kann.
 
-# Region 2: Verlorene High-tech Stadt
+# Region 2: Verlorene Stadt Technologica
 
 
 # Region 3: Verseuchte Mangrovenküste
