@@ -6,7 +6,7 @@ Der Wald ist von einem Pilz befallen der einen hohen Geist, den Hüter des Walde
 
 ## Storyeinstieg
 
-Asra, die Schwester der Hauptfigur Konah ist Krank (eventuell auch andersherum?Wahl der Hauptfigur?), doch seit einigen Wochen ist das Dorf von der Außenwelt abgeschnitten, also macht die Hauptfigur sich selbst auf den Weg zum Dorfältesten um diesen nach Rat zu fragen. Der Dorfälteste Rato erzählt der Hauptfigur das der sich ausbreitende Pilzbefall des Waldes Ursache der Krankheit ist. Er kann nur aufgehalten werden wenn jemand mit hilfe von trainierten Spirits den Hüter des Waldes erlößt.
+Asra, die Schwester der Hauptfigur Konah ist krank (eventuell auch andersherum? Wahl der Hauptfigur?), doch seit einigen Wochen ist das Dorf von der Außenwelt abgeschnitten, also macht die Hauptfigur sich selbst auf den Weg zum Dorfältesten um diesen nach Rat zu fragen. Der Dorfälteste Rato erzählt der Hauptfigur das der sich ausbreitende Pilzbefall des Waldes Ursache der Krankheit ist. Er kann nur aufgehalten werden wenn jemand mit hilfe von trainierten Spirits den Hüter des Waldes erlößt.
 
 Der Weg führt durch den Spukwald, ein Großteil der dortigen Spirits sind durch einen Pilz mutiert, viele Wege im Wald sind blockiert und der Spieler lernt das der Pilz sich auszubreiten und das Dorf zu überwuchern droht.
 
